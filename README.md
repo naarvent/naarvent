@@ -22,12 +22,12 @@
 
 ## Projects
 
-### 🎧 [Spotify-TUI](https://github.com/naarvent/Spotify-TUI)
+### 🎧 [spt-tui](https://github.com/naarvent/spt-tui)
 
-Keyboard-driven music client for the terminal. Spotify, YouTube Music and Subsonic/Navidrome in one interface, with offline downloads, a local library, synced and karaoke lyrics, and an audio visualizer.
+A music player for the terminal. It plays your Navidrome, Subsonic or Jellyfin server, your own files, Spotify and YouTube Music, with offline downloads, synced and karaoke lyrics, and an audio visualizer. Formerly Spotify-TUI.
 
 <p align="center">
-  <a href="https://github.com/naarvent/Spotify-TUI"><img src="https://raw.githubusercontent.com/naarvent/Spotify-TUI/main/assets/demo/overview.gif" alt="Spotify-TUI: search, play and Now Playing" width="720"></a>
+  <a href="https://github.com/naarvent/spt-tui"><img src="https://raw.githubusercontent.com/naarvent/spt-tui/main/assets/demo.gif" alt="spt-tui: search, open an album, play it, lyrics, karaoke and visualizer" width="720"></a>
 </p>
 
 `Python` `Textual`
